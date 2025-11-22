@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Base de Conhecimento</title>
+    <style>
+        main section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start; /* Alinha os itens à esquerda, mas eles preencherão o espaço */
+            gap: 16px; /* Adiciona um espaço entre os cartões de filme */
+        }
+        main section article {
+            flex: 1 1 300px; /* Permite que os itens cresçam e encolham, com uma base de 300px */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Last Action Heroes</h1>
+        <div class="search-container">
+            <input type="text" placeholder="Digite um filme">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <!-- <article>
+                <h2>O Grande Dragão Branco</h2>
+                <p>1988</p>
+                <p> Frank Dux (Jean-Claude Van Damme) passou boa parte da vida sendo treinado por Tanaka (Roy Chiao) para participar do kumite, 
+                    um torneio mundial de artes marciais onde é comum que os participantes se machuquem seriamente e, às vezes, sejam mortos.
+                </p>
+                <a href="https://www.adorocinema.com/filmes/filme-44854/" target="_blank" rel="noopener noreferrer">Saiba mais</a>
+            </article>
+
+            <article>
+                <h2>O Predador</h2>
+                <p>1987</p>
+                <p> O major Alan "Dutch" Schaefer (Arnold Schwarzenegger) lidera uma equipe de resgate em uma selva da América Central, 
+                    para tentar encontrar um ministro estrangeiro e funcionários do governo que saíram da rota e se perderam.</p>
+                <a href="https://www.adorocinema.com/filmes/filme-43225/" target="_blank" rel="noopener noreferrer">Saiba mais</a>
+            </article> -->
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-location">
+            <p>Brasil</p>
+        </div>
+        <ul class="footer-links">
+            <li>
+                <a href="https://www.imdb.com/pt/?ref_=tt_nv_home">imdb</a>
+            </li>
+            <li>
+                <a href="https://www.netflix.com/br/">Netflix</a>
+            </li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
