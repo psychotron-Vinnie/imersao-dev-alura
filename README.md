@@ -28,14 +28,9 @@ O projeto foi construído utilizando as seguintes tecnologias:
 
 ## 🚀 Como Executar o Projeto
 
-Como este é um projeto front-end puro, você não precisa de um servidor complexo para executá-lo.
+---
 
 1.  Clone o repositório:
     ```bash
     (https://psychotron-vinnie.github.io/imersao-dev-alura/)
     ```
-
-## 👨‍💻 Autor
-
-[[!LinkedIn](https://www.linkedin.com/in/seu-linkedin/](https://www.linkedin.com/in/vinicius-chavari-69a657392/))
-[[!GitHub](https://github.com/seu-usuario/](https://github.com/psychotron-Vinnie))
