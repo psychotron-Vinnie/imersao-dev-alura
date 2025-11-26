@@ -32,5 +32,5 @@ O projeto foi construído utilizando as seguintes tecnologias:
 
 1.  Clone o repositório:
     ```bash
-    (https://viniciuschavari.github.io/imersao-dev-alura/)
+    https://viniciuschavari.github.io/imersao-dev-alura
     ```
