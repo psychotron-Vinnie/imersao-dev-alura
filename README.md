@@ -32,17 +32,8 @@ Como este é um projeto front-end puro, você não precisa de um servidor comple
 
 1.  Clone o repositório:
     ```bash
-    git clone https://github.com/seu-usuario/seu-repositorio.git
+    (https://psychotron-vinnie.github.io/imersao-dev-alura/)
     ```
-2.  Navegue até o diretório do projeto:
-    ```bash
-    cd seu-repositorio
-    ```
-3.  Abra o arquivo `index.html` no seu navegador de preferência.
-
-E pronto! A galeria de heróis estará à sua disposição.
-
----
 
 ## 👨‍💻 Autor
 
